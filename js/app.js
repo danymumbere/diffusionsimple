@@ -212,4 +212,3 @@ function initialiserConseils() {
     </div>
   `).join("");
 }
-</script>
