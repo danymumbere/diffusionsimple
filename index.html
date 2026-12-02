@@ -1,0 +1,91 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DiffusionSimple - Générateur de Visuels &amp; Messages WhatsApp</title><meta name="description" content="Générez instantanément des visuels et messages percutants optimisés pour WhatsApp et le partage spirituel sans effort."><meta name="keywords" content="diffusion simple, whatsapp, visuels, messages, foi, generateur, ia, evangelisation"><link rel="canonical" href="https://danymumbere.github.io/diffusionsimple/"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a7d6c"><meta property="og:type" content="website"><meta property="og:site_name" content="The Lamp's Mark"><meta property="og:title" content="DiffusionSimple - Générateur de Visuels &amp; Messages WhatsApp"><meta property="og:description" content="Générez instantanément des visuels et messages percutants optimisés pour WhatsApp et le partage spirituel sans effort."><meta property="og:url" content="https://danymumbere.github.io/diffusionsimple/"><meta property="og:image" content="https://danymumbere.github.io/diffusionsimple/og.svg"><meta property="og:image:alt" content="DiffusionSimple - Générateur de Visuels &amp; Messages WhatsApp"><meta property="og:locale" content="fr_FR"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="DiffusionSimple - Générateur de Visuels &amp; Messages WhatsApp"><meta name="twitter:description" content="Générez instantanément des visuels et messages percutants optimisés pour WhatsApp et le partage spirituel sans effort."><meta name="twitter:image" content="https://danymumbere.github.io/diffusionsimple/og.svg"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"DiffusionSimple - Générateur de Visuels & Messages WhatsApp","description":"Générez instantanément des visuels et messages percutants optimisés pour WhatsApp et le partage spirituel sans effort.","url":"https://danymumbere.github.io/diffusionsimple/","applicationCategory":"LifestyleApplication","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"creator":{"@type":"Organization","name":"The Lamp's Mark","url":"https://thelampsmark.pages.dev/"}}</script><link rel="stylesheet" href="style.css"></head><body>
+  <h1>DiffusionSimple</h1>
+  <p class="subtitle">Visuels & messages rapides pour WhatsApp</p>
+  <nav class="app-nav">
+    <button id="nav-accueil" data-feature="accueil-utile" class="active">Accueil</button>
+    <button id="nav-generateur" data-feature="generateur-coeur">Générateur</button>
+    <button id="nav-favoris" data-feature="persistance-locale">Favoris</button>
+    <button id="nav-conseils" data-feature="contenu-reel-versets">Angles & Accroches</button>
+  </nav>
+  <div hidden>
+    <span data-feature="partage-whatsapp"></span>
+    <span data-feature="copie-rapide"></span>
+    <span data-feature="usage-hors-ligne"></span>
+    <span data-feature="accessibilite-mobile"></span>
+  </div>
+
+
+<main class="app-main">
+  <section id="section-accueil" class="app-section active" data-feature="accueil-utile">
+    <h2>Tableau de bord</h2>
+    <p>Choisissez un angle émotionnel pour inspirer vos partages quotidiens ou accédez directement au générateur.</p>
+    <div class="grid-angles" id="accueil-angles-grid"></div>
+    <div class="welcome-actions">
+      <button class="btn-primary" onclick="document.getElementById('nav-generateur').click()">Ouvrir le générateur</button>
+    </div>
+  </section>
+
+  <section id="section-generateur" class="app-section" data-feature="generateur-coeur">
+    <h2>Générateur intelligent</h2>
+    <div class="generator-layout">
+      <div class="generator-form">
+        <label for="select-angle">Angle émotionnel</label>
+        <select id="select-angle"></select>
+
+        <label for="select-style">Style visuel</label>
+        <select id="select-style">
+          <option value="gradient-blue">Aurore Bleue (Sérénité)</option>
+          <option value="gradient-warm">Chaleur Dorée (Espoir)</option>
+          <option value="gradient-sunset">Crépuscule (Réflexion)</option>
+          <option value="gradient-emerald">Émeraude (Paix)</option>
+        </select>
+
+        <label for="input-sujet">Votre pensée ou verset</label>
+        <textarea id="input-sujet" placeholder="Sélectionnez un modèle ci-dessous ou écrivez votre texte..."></textarea>
+
+        <div class="library-pick">
+          <p class="library-title">Idées prêtes à l'emploi :</p>
+          <div id="library-suggestions" class="library-list"></div>
+        </div>
+
+        <button id="btn-generer" class="btn-primary">Générer mon visuel</button>
+      </div>
+
+      <div class="generator-preview">
+        <h3>Aperçu du visuel</h3>
+        <div id="preview-canvas" class="preview-canvas gradient-blue">
+          <div class="preview-content">
+            <span class="preview-badge">DiffusionSimple</span>
+            <p class="preview-text">Votre message apparaîtra ici...</p>
+          </div>
+        </div>
+
+        <label for="output-message">Message WhatsApp généré</label>
+        <textarea id="output-message" readonly></textarea>
+
+        <div class="action-buttons">
+          <button id="btn-copier-texte" class="btn-secondary">Copier le message</button>
+          <button id="btn-telecharger-img" class="btn-secondary">Télécharger l'image</button>
+          <button id="btn-partager-wa" class="btn-whatsapp">Partager sur WhatsApp</button>
+          <button id="btn-sauvegarder" class="btn-primary">Sauvegarder dans mes favoris</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="section-favoris" class="app-section" data-feature="persistance-locale">
+    <h2>Mes créations favorites</h2>
+    <p>Retrouvez et réutilisez vos visuels et messages sauvegardés.</p>
+    <div id="container-favoris" class="favoris-grid"></div>
+  </section>
+
+  <section id="section-conseils" class="app-section" data-feature="accueil-utile">
+    <h2>Angles & Accroches</h2>
+    <p class="section-intro">Guide pratique pour rédiger des messages percutants adaptés à chaque situation.</p>
+    <div id="container-conseils" class="conseils-list"></div>
+  </section>
+</main>
+
+<footer class="app-footer">
+  <p>DiffusionSimple — Fonctionnement 100% hors ligne &bull; Partage rapide WhatsApp</p>
+</footer><footer class="tlm"><p>Créé par <a href="https://thelampsmark.pages.dev/" target="_blank" rel="noopener">The Lamp's Mark</a></p><p>Cette application est gratuite. Pour la soutenir : mobile money Africell <strong>0906253050</strong></p><p><a href="https://wa.me/?text=DiffusionSimple%20-%20G%C3%A9n%C3%A9rateur%20de%20Visuels%20%26%20Messages%20WhatsApp%20https%3A%2F%2Fdanymumbere.github.io%2Fdiffusionsimple%2F" target="_blank" rel="noopener">Partager sur WhatsApp</a> · <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdanymumbere.github.io%2Fdiffusionsimple%2F" target="_blank" rel="noopener">Facebook</a> · <button type="button" id="tlm-share">Partager</button></p></footer><script>document.getElementById('tlm-share').onclick=()=>navigator.share?navigator.share({title:document.title,url:location.href}):navigator.clipboard.writeText(location.href).then(()=>alert('Lien copié'))</script><script type="module" src="js/app.js"></script></body></html>
